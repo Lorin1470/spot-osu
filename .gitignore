@@ -1,0 +1,25 @@
+# Secrets & local user state
+.spotify_token.json
+config.json
+history.json
+last_sync_report.txt
+download_audit.json
+easier_alternatives.json
+
+# Downloads & beatmap artifacts
+downloads/
+*.osz
+*.part
+
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+
+# OS / Editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

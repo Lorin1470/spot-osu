@@ -1,0 +1,21 @@
+{
+  "spotify_client_id": "",
+  "spotify_redirect_uri": "http://127.0.0.1:8888/callback",
+  "download_dir": "C:\\Users\\YOUR_NAME\\AppData\\Local\\osu!\\Songs",
+  "mirror_order": [
+    "osu.direct",
+    "sayobot",
+    "catboy.best",
+    "nerinyan"
+  ],
+  "game_mode": "osu",
+  "status_filter": "any",
+  "no_video": true,
+  "min_match_score": 0.58,
+  "check_existing_songs": true,
+  "prefer_low_difficulty": true,
+  "max_min_star": 4.0,
+  "auto_open_osz": false,
+  "request_delay": 0.4,
+  "max_results_per_track": 8
+}
